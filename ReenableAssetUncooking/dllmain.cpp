@@ -5,9 +5,9 @@
 #include "utils.h"
 #include <string>
 
-constexpr const char* ASI_VERSION = "1.0";
+constexpr const char* ASI_VERSION = "1.1";
 
-const char* pJumpIfCooked = "74 1A 45 8D ? ? 48 8D 15 ? ? ? ? 48 8D 4D ? FF 15 ? ? ? ? E9";
+const char* pJumpIfCooked = "74 1A ? 8D ? ? 48 8D 15 ? ? ? ? 48 8D 4D ? FF 15 ? ? ? ? E9";
 
 using namespace Memory::VP;
 
